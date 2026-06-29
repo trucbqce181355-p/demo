@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Tasks</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Student Tasks</h1>
+    
+    <section class="card">
+      <h2>Thêm task</h2>
+      <form id="taskForm">
+        <input id="titleInput" type="text" placeholder="VD: Làm bài Express" required />
+        <button type="submit">Add</button>
+      </form>
+      <p id="message"></p>
+    </section>
+
+    <section class="card">
+      <h2>Danh sách công việc</h2>
+      <ul id="taskList"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
